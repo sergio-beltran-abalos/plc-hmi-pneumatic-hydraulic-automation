@@ -14,6 +14,10 @@
 
 ---
 
+## My Contribution
+
+I developed PLC and HMI implementations in collaboration with my lab partner during the Hydraulic and Pneumatic Systems course at UTEC. My work included Ladder sequencing and analog scaling, HMI supervision, circuit simulation and testing on physical Festo electropneumatic and electrohydraulic training benches. The project provides practical experience in translating a control requirement into a programmable sequence, validating I/O behaviour and documenting the implemented system.
+
 ## Core Industrial Automation Competencies
 
 - **PLC Programming (`Siemens S7-1200` / `TIA Portal V15`):** Structured `LAD` programming covering single/continuous cycles, `SET`/`RESET` state-machine step sequencers, `IEC_Timer` (`TON`) delays, `CTU` cycle counters, and multi-group cascade architectures.
@@ -104,6 +108,19 @@ All simulated circuits and TIA Portal PLC/HMI programs were wired and commission
 </p>
 
 ---
+
+## Commissioning & Diagnostic Reference
+
+The following verification map summarizes the evidence included in this academic laboratory project and connects the control architecture with a technician's diagnostic workflow.
+
+| Subsystem | Verification evidence | Relevant diagnostic information |
+| :--- | :--- | :--- |
+| Sequencing | Ladder state transitions, timers and counters | Expected step, active memory bits, sensor status and commanded outputs |
+| Analog instrumentation | NORM_X / SCALE_X screenshots | Raw analog value, scaled engineering unit, expected pressure / RPM range |
+| HMI and communications | WinCC process screens and PROFINET connection | Actual vs. displayed process value, tag mapping and communication status |
+| Pneumatic / hydraulic circuits | FluidSIM diagrams and physical bench photographs | Expected actuator motion, initial conditions and sequence observed in testing |
+
+The evidence is useful for documenting and communicating a fault before escalating a service request. The work shown was performed on university training benches.
 
 ## Technical Progression Summary
 
