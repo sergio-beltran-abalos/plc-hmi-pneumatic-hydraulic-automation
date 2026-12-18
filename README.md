@@ -109,6 +109,10 @@ All simulated circuits and TIA Portal PLC/HMI programs were wired and commission
 
 ---
 
+## Original Laboratory Evidence
+
+Explore the [Ladder network sequence and physical bench evidence](docs/lab_evidence.md) from the original laboratory reports. The evidence includes the timed pneumatic cascade, an eight-network hydraulic SET/RESET sequence, analog scaling and HMI screens, with source page references. Screenshots document the implemented programs; the editable TIA Portal project is still to be recovered.
+
 ## Commissioning & Diagnostic Reference
 
 The following verification map summarizes the evidence included in this academic laboratory project and connects the control architecture with a technician's diagnostic workflow.
